@@ -2,3 +2,5 @@ venv/
 config/
 .ffmpeg_version
 ffmpeg/
+__pycache__/
+*.py[cod]
