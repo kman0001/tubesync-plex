@@ -63,7 +63,7 @@ PY_FILE="$BASE_DIR/tubesync-plex-metadata.py"
 REQ_FILE="$BASE_DIR/requirements.txt"
 
 # Files/folders to keep
-KEEP=(".git" "venv" ".ffmpeg_version" "config" "json_to_nfo" "README.md" "requirements.txt" "tubesync-plex-metadata.py" "tubesync-plex.sh")
+KEEP=(".git" "venv" ".ffmpeg_version" "config" "json_to_nfo" "README.md" "requirements.txt" "tubesync-plex-metadata.py" "tubesync_plex" "tubesync-plex.sh")
 
 # ----------------------------
 # 2. Initialize or update Git repository

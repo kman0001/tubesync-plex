@@ -54,6 +54,7 @@ COPY --from=builder /app/venv /app/venv
 
 # Application
 COPY tubesync-plex-metadata.py .
+COPY tubesync_plex ./tubesync_plex
 COPY entrypoint.sh .
 
 # ==========================================

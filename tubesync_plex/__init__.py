@@ -1,0 +1,1 @@
+"""TubeSync Plex metadata application."""
