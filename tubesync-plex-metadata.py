@@ -303,7 +303,21 @@ def remove_from_cache(video_path):
 # FFmpeg setup (from GitHub)
 # ==============================
 def setup_ffmpeg():
-    arch = platform.machine()
+    arch = os.environ.get("TARGETARCH") or platform.machine()
+    arch_aliases = {
+        "amd64": "amd64",
+        "x86_64": "amd64",
+        "x64": "amd64",
+        "arm64": "arm64",
+        "aarch64": "arm64",
+    }
+    arch = arch_aliases.get(arch.lower())
+    if arch is None:
+        logging.error(
+            f"Unsupported FFmpeg architecture: {os.environ.get('TARGETARCH') or platform.machine()}"
+        )
+        return
+
     base_url = f"https://raw.githubusercontent.com/kman0001/tubesync-plex/main/ffmpeg/{arch}"
 
     ffmpeg_url = f"{base_url}/ffmpeg"

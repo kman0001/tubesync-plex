@@ -60,6 +60,7 @@ COPY entrypoint.sh .
 # FFmpeg
 # ==========================================
 ARG TARGETARCH
+ENV TARGETARCH=${TARGETARCH}
 
 COPY ffmpeg/${TARGETARCH}/ffmpeg /usr/local/bin/ffmpeg
 COPY ffmpeg/${TARGETARCH}/ffprobe /usr/local/bin/ffprobe
