@@ -57,7 +57,7 @@ FFMPEG_BIN = VENVDIR / "bin/ffmpeg"
 FFPROBE_BIN = VENVDIR / "bin/ffprobe"
 FFMPEG_VERSION_FILE = BASE_DIR / ".ffmpeg_version"
 
-VIDEO_EXTS = (".mkv", ".mp4", ".avi", ".mov", ".wmv", ".flv", ".m4v")
+VIDEO_EXTS = (".mkv", ".mp4", ".avi", ".mov", ".wmv", ".flv", ".m4v", ".webm")
 cache_lock = threading.Lock()
 
 # Language mapping for subtitles
